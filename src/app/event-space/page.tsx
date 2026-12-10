@@ -20,7 +20,7 @@ const EVENT_VENUE_JSON_LD = {
   "@type": "EventVenue",
   name: "w3.hub Event Space",
   url: "https://w3hub.berlin/event-space",
-  maximumAttendeeCapacity: 250,
+  maximumAttendeeCapacity: 199,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Möckernstraße 120",
@@ -32,15 +32,17 @@ const EVENT_VENUE_JSON_LD = {
   isPartOf: { "@id": "https://w3hub.berlin/#organization" },
 };
 
+const EVENT_TITLE = "Event Space in Berlin Kreuzberg and Mitte | w3.hub by Circuit";
+const EVENT_DESCRIPTION =
+  "Event floors for AI, robotics, quantum and blockchain conferences, hackathons and meetups in Berlin Kreuzberg, on the border to Mitte. Quote on request.";
+
 export const metadata: Metadata = {
-  title: "Tech Event Space Berlin | Factory Loft, up to 250 Guests | w3.hub",
-  description:
-    "Event location for AI, robotics, quantum and blockchain conferences, hackathons and meetups in Berlin Kreuzberg. Two 500 sqm listed factory lofts at Gleisdreieck, up to 250 guests. Get a quote.",
+  title: EVENT_TITLE,
+  description: EVENT_DESCRIPTION,
   alternates: { canonical: "/event-space" },
   openGraph: {
-    title: "Tech Event Space Berlin | Factory Loft, up to 250 Guests | w3.hub",
-    description:
-      "Event location for AI, robotics, quantum and blockchain conferences, hackathons and meetups in Berlin Kreuzberg. Two 500 sqm listed factory lofts at Gleisdreieck, up to 250 guests. Get a quote.",
+    title: EVENT_TITLE,
+    description: EVENT_DESCRIPTION,
     url: "https://w3hub.berlin/event-space",
     siteName: "w3.hub",
     images: ["/images/og-image.jpg"],
@@ -48,9 +50,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tech Event Space Berlin | Factory Loft, up to 250 Guests | w3.hub",
-    description:
-      "Event location for AI, robotics, quantum and blockchain conferences, hackathons and meetups in Berlin Kreuzberg. Two 500 sqm listed factory lofts at Gleisdreieck, up to 250 guests. Get a quote.",
+    title: EVENT_TITLE,
+    description: EVENT_DESCRIPTION,
     images: ["/images/og-image.jpg"],
   },
 };
@@ -64,7 +65,7 @@ export default function EventSpacePage() {
       />
       <EventHero />
       <AnswerIntro
-        text="The w3.hub event space in Berlin Kreuzberg offers two 500 sqm lofts for up to 250 guests standing or 100 seated, with an in-house events team, bar and kitchen and a full AV setup. Built for AI, robotics, quantum and blockchain conferences, hackathons and meetups."
+        text="The w3.hub event space in Berlin Kreuzberg, on the border to Mitte, offers two 500 sqm event lofts for up to 199 guests per floor, with an in-house events team, bar and kitchen and a full AV setup. Built for AI, robotics, quantum and blockchain conferences, hackathons and meetups."
         amenities={["av", "team", "coffee", "rooms"]}
       />
       <TrustedBy label="Trusted for events by" />

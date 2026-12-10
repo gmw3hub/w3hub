@@ -14,9 +14,9 @@ import MemberBenefits from "@/components/coworking/MemberBenefits";
 import Location from "@/components/sections/Location";
 import Faq from "@/components/sections/Faq";
 
-const TITLE = "Coworking for AI, Robotics, Quantum & Blockchain Teams | w3.hub Berlin";
+const TITLE = "Coworking in Berlin Kreuzberg and Mitte | w3.hub by Circuit";
 const DESCRIPTION =
-  "Flex desks, dedicated desks and private offices for deep tech startups in Berlin Kreuzberg. High speed internet, meeting rooms, community events. From €30/day.";
+  "Flex desks, dedicated desks and private offices for AI and deep tech teams in Berlin Kreuzberg, on the border to Mitte. From €30/day.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -43,7 +43,7 @@ export default function CoWorkingPage() {
     <main className="flex flex-1 flex-col">
       <CoworkingHero />
       <AnswerIntro
-        text="Coworking at w3.hub in Berlin Kreuzberg: Club membership €180/month (Mon to Fri, 9 to 17), Pro €275/month (24/7 access, 15h meeting rooms included), Day Pass €30, and private team offices for 4 to 12 people on request."
+        text="Coworking at w3.hub in Berlin Kreuzberg, on the border to Mitte: Club membership €180/month (Mon to Fri, 9:00 to 18:00), Pro €275/month (24/7 access, 15h meeting rooms included), Day Pass €30, and private team offices for 4 to 12 people on request."
         amenities={["clock", "desk", "rooms", "wifi"]}
       />
       <PartnerMarquee />

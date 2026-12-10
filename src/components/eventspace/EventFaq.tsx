@@ -14,7 +14,7 @@ const FAQS: QA[] = [
   },
   {
     q: "How many people fit into the event space?",
-    a: "Up to 250 guests standing or 100 seated, across two 500 sqm factory lofts in Berlin Kreuzberg.",
+    a: "Up to 199 guests per floor, across two 500 sqm factory lofts in Berlin Kreuzberg, on the border to Mitte. Events can run on several floors.",
   },
   {
     q: "Can we book catering?",

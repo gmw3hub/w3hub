@@ -10,7 +10,7 @@ export default function AboutHost() {
     <section className="w-full bg-paper py-16 md:py-20 lg:py-24">
       <div className="mx-auto flex max-w-[1136px] flex-col items-center px-5 md:px-8">
         <SectionReveal className="flex flex-col items-center gap-5 text-center">
-          <Badge variant="eyebrow-mint">part of w3.group</Badge>
+          <Badge variant="eyebrow-mint">part of Circuit Berlin</Badge>
           <h2 className="font-display font-extrabold text-ink text-[32px] sm:text-[36px] lg:text-[40px] leading-[1.1] lg:leading-[48px]">
             About the host
           </h2>
@@ -21,7 +21,7 @@ export default function AboutHost() {
             <div className="relative aspect-16/10 w-full overflow-hidden rounded-2xl md:aspect-auto md:w-[472px] md:shrink-0">
               <Image
                 src="/images/host-w3group.webp"
-                alt="The w3.group team in Berlin"
+                alt="The team behind w3.hub at w3.hub Berlin Kreuzberg"
                 fill
                 sizes="(min-width: 768px) 472px, 100vw"
                 className="object-cover"
@@ -38,13 +38,12 @@ export default function AboutHost() {
               <DottedDivider variant="dark-wide" className="h-[5px] w-full" />
 
               <p className="font-body text-[16px] leading-6 text-ink">
-                w3.group is a leading frontier tech ecosystem in Germany, comprised
-                of an investment arm, an infrastructure provider as well as a media
-                house with strong network effects.
+                w3.hub is a brand of Circuit Berlin, our home for frontier-tech
+                builders in Berlin Kreuzberg, on the border to Mitte.
               </p>
 
-              <PillButton href="https://w3.group" external size="lg" className="mt-1 self-start">
-                Learn about w3.group
+              <PillButton href="https://circuit.berlin" external size="lg" className="mt-1 self-start">
+                Visit Circuit Berlin
               </PillButton>
             </div>
           </Card>

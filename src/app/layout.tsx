@@ -36,9 +36,9 @@ const caveat = Caveat({
 });
 
 const HOME_TITLE =
-  "w3.hub | Innovation & Startup Hub Berlin – AI, Robotics, Quantum & Blockchain";
+  "w3.hub by Circuit | Coworking and Event Space in Berlin Kreuzberg and Mitte";
 const HOME_DESCRIPTION =
-  "w3.hub is Berlin's innovation & startup hub in Kreuzberg: 2,500 sqm of coworking, private offices and two 500 sqm event lofts for AI, robotics, quantum and blockchain builders. Book a tour.";
+  "Coworking, private offices and event floors for AI, robotics, quantum and blockchain teams in Berlin. Kreuzberg, on the border to Mitte.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://w3hub.berlin"),
@@ -64,15 +64,15 @@ export const metadata: Metadata = {
   },
 };
 
-// schema.org LocalBusiness — one organization node reused across the site.
+// schema.org CoworkingSpace — one organization node reused across the site.
 const ORG_JSON_LD = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
+  "@type": "CoworkingSpace",
   "@id": "https://w3hub.berlin/#organization",
   name: "w3.hub",
-  alternateName: "w3hub Berlin – The Premiere Builder Club",
+  alternateName: ["Circuit Berlin", "w3hub Berlin"],
   description:
-    "Berlin's innovation & startup hub for AI, robotics, quantum and blockchain. 2,500 sqm of coworking, private offices and two 500 sqm event lofts in Berlin Kreuzberg.",
+    "Coworking, private offices and event floors for AI, robotics, quantum and blockchain teams in Berlin. Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck. A Circuit Berlin house.",
   url: "https://w3hub.berlin",
   email: "gm@w3hub.berlin",
   telephone: "+4915214912040",
@@ -84,6 +84,11 @@ const ORG_JSON_LD = {
     addressCountry: "DE",
   },
   geo: { "@type": "GeoCoordinates", latitude: 52.4989, longitude: 13.3808 },
+  parentOrganization: {
+    "@type": "Organization",
+    name: "Circuit Berlin",
+    url: "https://circuit.berlin",
+  },
   sameAs: [
     "https://de.linkedin.com/company/w3-hub",
     "https://www.instagram.com/w3.hub/",
@@ -93,7 +98,7 @@ const ORG_JSON_LD = {
   foundingDate: "2022",
   areaServed: "Berlin",
   keywords:
-    "Startup Hub Berlin, AI Coworking Berlin, Robotics Hub Berlin, Quantum Startup Berlin, Blockchain Event Space Berlin, Tech Event Space Kreuzberg",
+    "Coworking Berlin Kreuzberg, Event Space Berlin Mitte, AI Coworking Berlin, Robotics Hub Berlin, Quantum Startup Berlin, Blockchain Event Space Berlin",
 };
 
 export default function RootLayout({
