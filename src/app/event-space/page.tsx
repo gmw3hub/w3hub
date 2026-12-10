@@ -65,7 +65,7 @@ export default function EventSpacePage() {
       />
       <EventHero />
       <AnswerIntro
-        text="The w3.hub event space in Berlin Kreuzberg, on the border to Mitte, offers two 500 sqm event lofts for up to 199 guests per floor, with an in-house events team, bar and kitchen and a full AV setup. Built for AI, robotics, quantum and blockchain conferences, hackathons and meetups."
+        text="The w3.hub event space in Berlin Kreuzberg, on the border to Mitte, offers two 500 sqm event lofts for up to 199 guests standing or 100 seated per floor, with an in-house events team, bar and kitchen and a full AV setup. Built for AI, robotics, quantum and blockchain conferences, hackathons and meetups."
         amenities={["av", "team", "coffee", "rooms"]}
       />
       <TrustedBy label="Trusted for events by" />

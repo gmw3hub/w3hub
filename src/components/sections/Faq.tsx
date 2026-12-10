@@ -26,7 +26,7 @@ const FAQS: QA[] = [
   },
   {
     q: "Can I book w3.hub for an event?",
-    a: "Yes. Up to 199 guests per floor, on several floors. Hackathons get 3 breakout rooms and 60 work spots and can run overnight. Send your date and guest count for a quote.",
+    a: "Yes. Up to 199 guests standing or 100 seated per floor, on several floors. Hackathons get 3 breakout rooms and 60 work spots and can run overnight. Send your date and guest count for a quote.",
   },
   {
     q: "Who runs w3.hub?",

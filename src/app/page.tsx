@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <main className="flex flex-col flex-1">
       <Hero />
-      <AnswerIntro text="w3.hub is a Circuit Berlin house for teams building in AI, robotics, quantum and blockchain: 2,500 sqm of coworking, private offices and event floors in a listed factory loft at Möckernstraße 120, in Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck. Coworking starts at €180/month, day passes are €30, and event floors host up to 199 guests per floor." />
+      <AnswerIntro text="w3.hub is a Circuit Berlin house for teams building in AI, robotics, quantum and blockchain: 2,500 sqm of coworking, private offices and event floors in a listed factory loft at Möckernstraße 120, in Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck. Coworking starts at €180/month, day passes are €30, and event floors host up to 199 guests standing or 100 seated per floor." />
       <StatsBand />
       <TrustedBy />
       <FourFrontiers />
