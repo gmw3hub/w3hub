@@ -42,7 +42,7 @@ const BUILDING = [
   "5 floors, 2,500 sqm total",
   "Historic building constructed in 1905",
   "Renovated in 2022",
-  "Located at Gleisdreieck Park",
+  "Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck",
 ];
 
 export default function Location() {
@@ -85,8 +85,9 @@ export default function Location() {
                 <div className="flex items-start gap-3">
                   <span aria-hidden className={BULLET_CLS} />
                   <p>
-                    <span className="font-bold">U-Bahn:</span> U1, U7 at Möckernbrücke
-                    / U2, U3 from Gleisdreieck Park
+                    <span className="font-bold">U-Bahn:</span> U Gleisdreieck (U1,
+                    U2, U3) and U Möckernbrücke (U1, U3, U7) are each about 5
+                    minutes on foot
                   </p>
                 </div>
                 <div className="flex items-start gap-3">

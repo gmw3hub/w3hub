@@ -63,7 +63,7 @@ function RoomCard({ room, index }: { room: Room; index: number }) {
         <div className="relative aspect-16/10 w-full overflow-hidden rounded-2xl bg-warm-grey">
           <Image
             src={room.image}
-            alt={`${room.title} at w3.hub`}
+            alt={`${room.title} at w3.hub Berlin Kreuzberg`}
             fill
             sizes="(min-width: 1200px) 560px, (min-width: 800px) 50vw, 100vw"
             className="object-cover transition-transform duration-500 ease-out hover:scale-[1.03]"

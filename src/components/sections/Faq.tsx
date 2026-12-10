@@ -6,27 +6,31 @@ type QA = { q: string; a: string };
 const FAQS: QA[] = [
   {
     q: "What is w3.hub?",
-    a: "w3.hub is Berlin's innovation & startup hub and builder club for AI, robotics, quantum and blockchain. 2,500 sqm of coworking and event space in a factory loft in Berlin Kreuzberg (Möckernstraße 120).",
+    a: "w3.hub is a coworking and event space for teams building in AI, robotics, quantum and blockchain. It is a Circuit Berlin house at Möckernstraße 120.",
   },
   {
     q: "Where is w3.hub located?",
-    a: "We're at Möckernstraße 120 in Berlin Kreuzberg, right next to Gleisdreieck Park. Closest stations are Möckernbrücke (U1, U7), Gleisdreieck (U2, U3) and Anhalter Bahnhof (S1, S2, S25, S26).",
+    a: "w3.hub is at Möckernstraße 120, 10963 Berlin, in Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck. U Gleisdreieck (U1, U2, U3) and U Möckernbrücke (U1, U3, U7) are each about 5 minutes on foot, and S Anhalter Bahnhof (S1, S2, S25, S26) is close by.",
+  },
+  {
+    q: "Is w3.hub in Kreuzberg or in Mitte?",
+    a: "The address is in Kreuzberg, right on the border to Mitte, next to Park am Gleisdreieck.",
   },
   {
     q: "Who uses w3.hub?",
-    a: "Founders, engineers and researchers in AI, robotics, quantum and blockchain, plus startups, VCs and creatives from Berlin and abroad.",
+    a: "Founders, developers and investors in frontier tech, plus the communities around them.",
   },
   {
     q: "What does a membership cost?",
-    a: "Pricing depends on the plan you pick: flex desks, dedicated desks or private offices. Reach out via the membership page for current rates and availability.",
+    a: "Club starts at €180 per month and covers weekdays from 9:00 to 18:00. Pro starts at €275 per month with 24/7 access. A day pass is €30. Private offices are priced on request.",
   },
   {
     q: "Can I book w3.hub for an event?",
-    a: "Yes. Two 500 sqm event lofts for tech conferences, hackathons, meetups, panels and private dinners, up to 250 guests standing or 100 seated. Open to members and external clients.",
+    a: "Yes. Up to 199 guests per floor, on several floors. Hackathons get 3 breakout rooms and 60 work spots and can run overnight. Send your date and guest count for a quote.",
   },
   {
     q: "Who runs w3.hub?",
-    a: "w3.hub is operated by w3.group, a leading frontier tech ecosystem in Germany, comprising an investment arm, an infrastructure provider and a media house.",
+    a: "w3.hub is a brand of Circuit Berlin.",
   },
 ];
 

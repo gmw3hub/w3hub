@@ -13,13 +13,14 @@ import HousePartners from "@/components/sections/HousePartners";
 import Newsletter from "@/components/sections/Newsletter";
 import Location from "@/components/sections/Location";
 import AboutHost from "@/components/sections/AboutHost";
+import KeyFacts from "@/components/sections/KeyFacts";
 import Faq from "@/components/sections/Faq";
 
 export default function Home() {
   return (
     <main className="flex flex-col flex-1">
       <Hero />
-      <AnswerIntro text="w3.hub is Berlin's innovation and startup hub for AI, robotics, quantum and blockchain: 2,500 sqm of coworking, private offices and event space in a listed factory loft at Möckernstraße 120, Berlin Kreuzberg. Coworking starts at €180/month, day passes are €30, and two 500 sqm event lofts host up to 250 guests." />
+      <AnswerIntro text="w3.hub is a Circuit Berlin house for teams building in AI, robotics, quantum and blockchain: 2,500 sqm of coworking, private offices and event floors in a listed factory loft at Möckernstraße 120, in Kreuzberg, on the border to Mitte, next to Park am Gleisdreieck. Coworking starts at €180/month, day passes are €30, and event floors host up to 199 guests per floor." />
       <StatsBand />
       <TrustedBy />
       <FourFrontiers />
@@ -33,6 +34,7 @@ export default function Home() {
       <Newsletter />
       <Location />
       <AboutHost />
+      <KeyFacts />
       <Faq />
     </main>
   );

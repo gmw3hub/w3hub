@@ -20,7 +20,7 @@ const PACKAGES: Pkg[] = [
   },
   {
     name: "Full-Day Conference",
-    meta: "up to 250 guests · full day",
+    meta: "up to 199 guests per floor · full day",
     tagline: "A full-day conference or summit across the venue.",
     includes: ["Both event lofts", "Full AV + streaming setup", "In-house events team", "Bar, catering & breakout rooms optional"],
     featured: true,

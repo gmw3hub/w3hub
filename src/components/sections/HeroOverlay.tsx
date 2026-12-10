@@ -44,9 +44,17 @@ export default function HeroOverlay() {
 
         <motion.p
           variants={fadeUp}
-          className="mt-4 max-w-[640px] font-body text-[16px] md:text-[18px] font-medium leading-7 text-white/85"
+          className="mt-3 font-body text-[14px] md:text-[15px] font-semibold text-mint"
         >
-          For builders in AI, Robotics, Quantum &amp; Blockchain.
+          w3.hub is a Circuit Berlin house.
+        </motion.p>
+
+        <motion.p
+          variants={fadeUp}
+          className="mt-3 max-w-[640px] font-body text-[16px] md:text-[18px] font-medium leading-7 text-white/85"
+        >
+          For builders in AI, Robotics, Quantum &amp; Blockchain, in Kreuzberg,
+          on the border to Mitte.
         </motion.p>
 
         <motion.div

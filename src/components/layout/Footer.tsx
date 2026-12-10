@@ -26,7 +26,7 @@ const COLUMNS: Column[] = [
   {
     heading: "Companies",
     items: [
-      { label: "w3.group", href: "https://w3.group" },
+      { label: "Circuit Berlin", href: "https://circuit.berlin" },
     ],
   },
 ];
@@ -92,6 +92,15 @@ export default function Footer() {
               </Link>
               <p className="text-[14px] font-semibold leading-5 text-slate-violet-700">
                 The Premiere Builder Club
+              </p>
+              <p className="text-[14px] font-medium leading-5 text-slate-violet-700">
+                w3.hub is a brand of{" "}
+                <SmartLink
+                  href="https://circuit.berlin"
+                  className="font-semibold text-ink hover:underline"
+                >
+                  Circuit Berlin
+                </SmartLink>
               </p>
               <div className="flex flex-col gap-1">
                 <a href="mailto:gm@w3hub.berlin" className={FOOTER_LINK_CLS}>

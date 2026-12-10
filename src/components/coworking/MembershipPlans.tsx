@@ -20,7 +20,7 @@ const PLANS: Plan[] = [
     tagline: "Work from our vibrant Club Lounge during regular business hours.",
     features: [
       "Flex desk in the Club Lounge area",
-      "Access Mon - Fri (09:00 to 17:00)",
+      "Access Mon - Fri (09:00 to 18:00)",
       "Community events & Kitchen access",
       "30 days flexible cancellation",
     ],
@@ -49,7 +49,7 @@ const PLANS: Plan[] = [
     unit: "net / day",
     tagline: "Drop in for a single day of focused work and community vibes.",
     features: [
-      "Access Mon - Fri (09:00 to 17:00)",
+      "Access Mon - Fri (09:00 to 18:00)",
       "High-speed WiFi & Coffee/Tea",
       "Access to community areas & booths",
       "No commitment",
