@@ -24,7 +24,10 @@ const FACTS: Fact[] = [
     term: "Meeting rooms",
     detail: "4 rooms for up to 6 people, 2 rooms for up to 10, bookable by the hour",
   },
-  { term: "Events", detail: "Up to 199 guests per floor, quote on request" },
+  {
+    term: "Events",
+    detail: "Up to 199 guests standing or 100 seated per floor, quote on request",
+  },
   {
     term: "Hackathons",
     detail: "3 breakout rooms, 60 work spots, overnight possible",

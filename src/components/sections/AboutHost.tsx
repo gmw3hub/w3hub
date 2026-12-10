@@ -38,8 +38,11 @@ export default function AboutHost() {
               <DottedDivider variant="dark-wide" className="h-[5px] w-full" />
 
               <p className="font-body text-[16px] leading-6 text-ink">
-                w3.hub is a brand of Circuit Berlin, our home for frontier-tech
-                builders in Berlin Kreuzberg, on the border to Mitte.
+                w3.hub is a brand of Circuit Berlin, the home for the people
+                building frontier technology in Berlin. Circuit brings together
+                the founders, engineers and investors across AI, robotics,
+                quantum and blockchain, and runs the spaces and events where they
+                meet, in Kreuzberg, on the border to Mitte.
               </p>
 
               <PillButton href="https://circuit.berlin" external size="lg" className="mt-1 self-start">

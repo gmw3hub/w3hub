@@ -66,8 +66,8 @@ function IconTech() {
 
 const FEATURES: Feature[] = [
   { title: "2×500m²", icon: <IconArea /> },
-  { title: "199 PAX per floor", icon: <IconStanding /> },
-  { title: "60 hackathon work spots", icon: <IconSeated /> },
+  { title: "199 PAX standing / floor", icon: <IconStanding /> },
+  { title: "100 PAX seated / floor", icon: <IconSeated /> },
   { title: "In-House events team", icon: <IconTeam /> },
   { title: "Bar / kitchen included", icon: <IconBar /> },
   { title: "High-end tech setup", icon: <IconTech /> },
